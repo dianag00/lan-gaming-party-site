@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- head
+
+        Purpose:
+        - Title used here shows up in the browser tab
+        - Link to the favicon (small image that appears in the browser tab)
+        - Link to the CSS file (used to style the webpage)
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 2 (STRETCH FEATURE) (favicon)
+        - [ ] Any time after
+        -->
+        <title>Handheld LAN Party Game Night</title>
+        <!--figure out why icon isn't showing-->
+        <link rel="icon" href="img\noun-gaming-4118824.png">
+        <link rel="stylesheet" href="styles.css">
+        
+        
+
+    </head>
+    
+    <body>
+    
+
+     <!-- navbar
+      Purpose:
+      - Navigation bar that allows users to jump to different sections of the webpage
+      - Also holds buttons for user settings (dark mode, reduce motion)
+      When To Modify:
+      - [ ] Project 4 (REQUIRED FEATURE)
+      - [ ] Project 5 (REQUIRED FEATURE) 
+      - [ ] Project 8 (STRETCH FEATURE) 
+      - [ ] Any time between / after
+
+      -->
+        <div class="navbar">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#event-schedule">Event Schedule</a></li>
+                <li><a href="#links">Links</a></li>
+                <li><button id="theme-button">Toggle Dark Mode</button></li>
+            </ul>
+        </div>
+
+        <!-- headings
+
+        Purpose:
+        - Main header section of the webpage
+        - Contains the title, subtitle, image, and key buttons for the webpage
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 3 (REQUIRED FEATURE) 
+        - [ ] Project 4 (REQUIRED FEATURE) 
+        - [ ] Any time after
+        -->
+        
+        <div class="header-container" id="home">
+            <div class="header-item">
+                <img id="header-img" src="img/Adobe Express - file.png" alt="Handheld LAN Party Game Night logo"/>
+            </div>
+
+            <div class="header-item">
+                <h1>Handheld LAN Party Game Night</h1>
+                <h2>Local network, lasting friends</h2>
+                <button type="button" class="header-button">Sign Up</button>
+                <button type="button" class="header-button">View Location</button>
+            </div>
+
+        </div>
+
+        
+        <!-- about
+
+        Purpose:
+        - Section for general info about the event
+        - Contains a video, description, and key points about the event
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 2 (STRETCH FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+        <h2 id="about">About the Event</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/UNGnO0d2wK4?si=AuyGI92WqJjySdUp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <p>Come join us for our LAN Party Game Night! Both casual and seasoned gamers are welcome to join! Let us know the handheld that you plan on bringing below, or if you don't have one, we will happily provide one for you! Our goal is to foster a community of people who are interested in gaming and building new friendships! </p>
+
+        <h3>No experience required, just bring your enthusiasm</h3>
+        <h4>Tag Line</h4>
+        <ul>
+            <li> <b>Bullet 1:</b> <i>Description</i></li>
+            <li> <b>Bullet 2:</b> <i>Description</i></li>
+            <li> <b>Bullet 3:</b> <i>Description</i></li>
+        </ul>
+
+        <!-- schedule
+
+        Purpose:
+        - Section for specific info about the event's schedule
+        - Contains images and descriptions of each activity
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+        <h2 id="event-schedule">Event Schedule</h2>
+        
+        <!-- add ids to the elements below to apply css to them <-->
+        <div class="schedule-container">
+            <div class="schedule-item">
+                <img alt="A Group of People Playing Cards." src="img/pexels-pavel-danilyuk-8111370.jpg" height="200" width="200"/>
+                <h3>Meet Your Fellow Gamers</h3>
+                <p>Grab a snack, play some card games, and meet your fellow gamers -- whether you're gaming for the first time or hundredth, everyone belongs here!</p>
+            </div>
+            <div class="schedule-item">
+                <img alt="Valve Steam Deck floating in the air" src="./img/pexels-alex-andrews-271121-14005916.jpg" height="200" width="200"/>
+                <h3>Choose Your Handheld</h3>
+                <p>Choose your handheld for the duration of the event! If you're new, choose the one that seems most comfortable to you. Try them out!</p>
+            </div>
+            <div class="schedule-item">
+                <img alt="An individual playing a game on an ASUS ROG ALLY X handheld pc" src="img/photo-1768560881346-d1c6ed7d6349.avif" width="200" height="200"/>
+                <h3>Pick a Game & Team Up</h3>
+                <p>Choose from a variety of games we have available, team up with your fellow gamers, and help each other out -- you never know what friendships might form along the way! </p>
+            </div>
+        </div>
+
+
+<!-- rsvp
+
+Purpose:
+- Section for users to sign up for the event
+- Contains a form for users to input their information, 
+and a list of other users who have signed up
+
+When To Modify:
+- [ ] Project 6 (REQUIRED FEATURE) 
+- [ ] Project 6 (STRETCH FEATURE) 
+- [ ] Any time after
+--> 
+<div id="rsvp">
+    <h2>RSVP</h2>
+    <div class="rsvp-container">
+        <div class="rsvp-para">
+            <p>Ready to hop into the party? Sign up below to team-up and meet new people, and play some great games! </p>
+        </div>
+        <div class="rsvp-participants">
+            <p>🎮 Billy from Napa has joined the party.</p>
+            <p>🎮 Emily from Vacaville has joined the party.</p>
+            <p>🎮 Jesse from Yountville has joined the party.</p>
+        </div>
+    </div>
+
+    <!--- Sign RSVP Form --->
+    <div class="form-container">
+        <form id="rsvp-form" title="rsvp-form">
+            <label for="name">Name:</label>
+            <input id="name" type="text">
+            <label for="email">Email:</label>
+            <input id="email" type="email">
+            <label for="city">City:</label>
+            <input id="city" type="text">
+            <label for="handheld"> What handheld will you bring?:</label>
+            <input id="handheld" type="text">
+             <!-- Submit button -->
+            <button id="rsvp-button">Submit RSVP</button>
+        </form>
+    </div>      
+</div>
+        
+        
+
+        
+
+
+        <!-- success modal [PLACEHOLDER] [ADDED IN UNIT 9] --> 
+
+        <!-- links
+
+        Purpose:
+        - Links to other resources related to the event
+
+        When To Modify:
+        - [ ] Project 2 (STRETCH FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+        <h2 id="links">Links</h2>
+        <p>This event may be fictional, but that doesn't mean you can't setup your own LAN Party!</p>
+
+        <!-- This <a> block is one link.  Copy and paste all 6 lines to create another link. -->
+        <a class="block" href="https://nordvpn.com/blog/lan-party/">
+            <article>
+                <h3>What is a LAN Party?</h3>
+                <p>Learn about LAN parties and how to set them up!</p>
+            </article>
+        </a>
+
+        <a class="block" href="https://www.tomshardware.com/video-games/handheld-gaming/best-pc-gaming-handhelds">
+            <article>
+                <h3>Read "Best Handheld Gaming PCs 2026"</h3>
+                <p>Learn about the top ranked PC Handheld Gaming PCs this year</p>
+            </article>
+        </a>
+
+        <a class="block" href="https://www.reddit.com/r/gaming/">
+            <article>
+                <h3>Join the r/gaming sub-reddit</h3>
+                <p>Discuss upcoming games and connect with other gamers</p>
+            </article>
+        </a>
+
+
+
+
+        <!-- footer [PLACEHOLDER] [ADDED IN UNIT 3] -->
+         <div class="footer">
+            <div>
+                <a href="https://en.wikipedia.org/wiki/LAN_party">Learn more |</a>
+                <a href="mailto:youremail@example.com">Contact Us</a>
+            </div>
+            <!--Might do a secondary footer for icon credit, will keep as is for now-->
+            <p>| "gaming" icon by Kevin from <a href="https://thenounproject.com/icon/gaming-4118824/">The Noun Project</a></p>
+            <p>| © 2025 Handheld LAN Party Game Night</p>
+
+
+
+        </div>
+
+
+
+
+        <!-- script [PLACEHOLDER] [ADDED IN UNIT 5] -->
+         <script src="index.js"></script>
+
+    </body>
+</html>

@@ -1,0 +1,509 @@
+/*** VSCodeEDU preview fix 
+
+  Purpose:
+  - Fix VSCodeEDU issue that causes a white border to show around
+    the preview window
+
+  When To Modify:
+  - If you change the background color of your webpage, you may need to update this rule too.
+***/
+html {
+  background-color: var(--bg-color);
+  scroll-padding-top: 100px;
+}
+
+/*** body ***
+  
+  Purpose:
+  - Add style rules for the body of your webpage
+  - This is useful if you want a rule to apply to EVERYTHING on your page
+    - (Tip: You can always override these rules later in the stylesheet)
+
+  When To Modify:
+  - [X] Project 3 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+body {
+  
+  /* Add a background color or image */
+  background-color: var(--bg-color); /* see bottom of file for color variables */
+
+  /* Customize the default size, color, and font for text*/
+  font-size: 16px;
+  color: var(--text-color);
+  font-family: Tahoma, sans-serif; /* This tells the browser: "Try to use `Tahoma`, and if you can't find it, use any sans-serif font." */
+
+  /* Put space around the edges of the webpage */
+  padding: 50px;
+
+  padding-bottom: 40px;
+}
+
+/*** Text ***
+  
+  Purpose: 
+  - Add style rules for headings (h1-6),
+    paragraphs (p), links (a), and buttons
+
+  When To Modify:
+  - [X] Project 3 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+
+
+h1 {
+  color: var(--h1-color);
+  padding-top: 10px;
+  padding-bottom: 10px;
+  
+}
+
+h2 {
+  color: var(--h2-color);
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+h3 {
+  color: var(--h3-color);
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+h4 {
+  color: var(--h4-color);
+  padding-top: 5px;
+  padding-bottom: 5px;
+    
+}
+
+p {
+  padding-top: 10px;
+  padding-bottom: 10px;
+
+}
+
+
+a, a * {
+  font-style: italic;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+    
+}
+
+
+/* Pseudo-classes to help style our links for different states:*/
+a:link {
+  color: #7371fc;
+}
+
+a:visited{
+  color:rgb(156, 43, 226);
+
+}
+
+a:hover{
+  color: #a551c3;
+}
+
+a:active {
+  color: rgb(82, 128, 255);
+}
+
+
+
+
+
+button {
+    /* Example Style, replace with your own! */
+    background-color: #a551c3;    /* button color */
+    color: white;               /* text color */
+    border: none;               /* hides the default border */
+    padding: 5px 12px;          /* space between button's text and edge */
+    border-radius: 5px;         /* curved edges instead of square */
+    cursor: pointer;            /* makes the cursor change when over button */
+}
+
+button:hover {
+    /* Make the button look different when the user hovers over it */
+  color:pink; 
+}
+
+ul { /* unordered list*/
+  list-style: square;
+}
+
+li { /* list items */
+  padding: 5px;
+
+}
+
+article h3 {
+  font-size: 15px;
+}
+
+article p {
+  font-size: 13px;
+}
+
+
+/*** header ***
+  
+  Purpose:
+  - Add style rules for your website's header section
+
+  When To Modify:
+  - [x] Project 3 (REQUIRED FEATURE) 
+  - [x] Project 4 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+.header-container { /* Example A: This styles elements with class="header-container" */
+  display: flex; /* renders element as a flexbox container*/
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-top: 20px;
+  padding-top: 50px;
+}
+
+
+/* The pseudoclass :nth-of-type(n) targets a specific element based on its position
+among siblings of the same type. In our case, .header-item:nth-of-type(1) targets
+the first div class with header-item and .header-item:nth-of-type(2) targets the
+second div with the class header-item. */ 
+
+/* Useful when you have multiple elements with
+the same class but you want to style them differently based on their order. It 
+lets us give different properties without needing separate ids. */
+
+.header-item:nth-of-type(1) {
+  width: 50%; 
+
+
+}
+
+.header-item:nth-of-type(2) {
+  width: 50%;
+}
+
+/* both header-left and header-right width percentages should add up to 100 */
+
+#header-img /* id specifically for the website logo*/ {
+  margin-left: auto; /* auto tells the browser to calculate the margin automatically */
+  margin-right: auto; 
+  width: 250px;
+  max-width: 300px; /* caps how large the image can appear on your page */
+
+
+}
+
+.header-button {
+  background-color: #a551c3;
+  text-align: center;
+  font-size: 14px;
+  color: rgb(255, 255, 255);
+  padding: 10px;
+  margin: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+
+}
+
+
+
+
+
+
+
+
+/*** footer ***
+  
+  Purpose:
+  - Add style rules for your website's footer section
+
+  When To Modify:
+  - [x] Project 3 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+/* flexbox container (aka bookshelf) footer controls how the children are arranged, but not the invdividual styling of each item, which we'll do below: */
+.footer { /* Example B: This styles elements with class="footer" */
+  position: fixed; /* The fixed position will mean it will stay anchored to the bottom of the page*/
+  left: 0;
+  bottom: 0;
+  /* Setting the left and bottom properties will mean it will be pinned to the left side of the webpage at the very bottom*/
+  width: 100%; /* The 100% width property will streth the footer to the edges of the page.*/
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  padding-left: 30px;
+  padding-right: 30px;
+  
+}
+
+/* Here we control the invidiual styling of the flexbox container's children (aka the books) */
+.footer p {
+  padding: 5px;
+
+}
+
+.footer a {
+  font-style: normal;
+}
+
+
+
+
+
+
+
+
+/*** Navigation bar (navbar) ***
+  
+  Purpose:
+  - Add style rules for your website's navbar
+
+  When To Modify:
+  - [X] Project 4 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  z-index: 1000; /* Ensures the navbar is on top of other elements */
+  list-style-type: none;
+  overflow: hidden;
+  position: fixed; /* if position is set to fixed, margin-bottom values will have no effect */
+  top: 0;
+  left: 0;
+  width: 100%;
+  margin-bottom: 10px; 
+  padding: 0;
+  
+}
+
+.navbar ul li {
+  float: left;
+  margin: 10px;
+}
+
+.navbar ul li a {
+  display: block;
+  text-decoration: none;
+  color:#a551c3;
+  text-align: center;
+  padding: 5px;
+    
+}
+
+.navbar ul li a:hover {
+  color: #7371fc;
+}
+
+
+/*** About Section ***
+  
+  Purpose:
+  - Add style rules for your website's About section
+
+  When To Modify:
+  - [ ] Project 3 (OPTIONAL)
+  - [ ] Project 4 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+
+/*** Schedule Section ***
+  
+  Purpose:
+  - Add style rules for your website's Schedule section
+
+  When To Modify:
+  - [X] Project 3 (OPTIONAL)
+  - [X] Project 4 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+/* Come back to this later: Add IDs to schedule items below to add properties to them:*/
+
+#event-schedule {
+  text-align: center;
+}
+
+.schedule-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly; /* spaces content evenly along horizontal / main axis */
+}
+
+.schedule-item {
+  width: 30%;
+  text-align: center;
+  background-color:var(--schedule-card-color);
+  border-radius: 5%;
+  padding: 10px;
+  
+
+}
+
+
+
+
+
+
+
+/*** Links Section ***
+  
+  Purpose:
+  - Add style rules for your website's Links section
+
+  When To Modify:
+  - [ ] Project 3 (OPTIONAL)
+  - [ ] Project 4 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+
+
+
+
+
+/*** RSVP Section ***
+  
+  Purpose:
+  - Add style rules for your website's RSVP form
+
+  When To Modify:
+  - [ ] Project 6 (REQUIRED FEATURE)
+  - [ ] Project 7 (REQUIRED FEATURE)
+  - [ ] Any time after
+***/
+
+.rsvp-container {
+  display: flex;
+  flex-direction: row;
+  gap: 20px; /* gap is applied to the container and controls the space between its children, compared to margin and padding which are applied to individual elements */
+  width: 100%;
+  padding-bottom: 50px;
+}
+
+
+/* Add other rsvp-related selectors here */
+.rsvp-para {
+  width: 55%;
+  padding-right: 10px;
+}
+
+.rsvp-participants {
+  width: 45%;
+  padding-right: 10px;
+}
+
+
+.error {
+  border-style: solid;
+  border-width: 2px;
+  border-color: red;
+  background-color: rgb(255, 173, 173);
+
+  /* Set border-color and background */
+}
+
+
+
+
+
+
+/*** Animations [PLACEHOLDER] [ADDED IN UNIT 8] ***/
+/*** Success Modal [PLACEHOLDER] [ADDED IN UNIT 9] ***/
+
+
+/* Figure out how to fix white border around page when applying dark mode; 
+    or apply dark mode class to html */
+/* Customize Dark Mode Theme */
+.dark-mode {
+  background-color: var(--bg-color-dark-mode);
+  color: var(--text-color-dark-mode);
+
+
+}
+
+.dark-mode .navbar ul li a {
+  color: #ca64ef;
+  
+}
+
+.dark-mode .navbar ul li a:hover {
+  color: #7371fc;
+
+}
+
+
+
+
+/* Add style to button */
+#theme-button {
+  padding: 8px;
+  font-weight: bold;
+
+
+}
+
+
+
+
+
+
+/*** Custom Colors (OPTIONAL) ***
+  
+  Purpose:
+  - Use CSS variables to define custom colors for your website
+  - To get you started, we've provided the color scheme used in our example site.
+  - To reference a color variable in your css, use var(--variable-name) in place of a color value
+
+  When To Modify:
+  - [ ] Any time (OPTIONAL)
+***/
+
+/* This is where your CSS variables are defined */
+/* CSS variables always start with two dashes --  */
+
+:root {
+    /* Light Mode */
+    --bg-color: #F5EFFF;
+    --text-color: #000000;
+    --h1-color: #7371FC;
+    --h2-color: #a594f9;
+    --h3-color: #eca3c9;
+    --h4-color: #e4aeae;
+    --schedule-card-color: #a551c3;
+
+
+    
+    /* Dark Mode */
+    --bg-color-dark-mode: #3e3377;
+    --text-color-dark-mode: #fff;
+
+
+
+
+    
+
+    /* Accent Colors */
+    --accent-color-light: #d2cff5;
+    --accent-color-medium: #684fb5;
+    --accent-color-dark: #482f95;
+    --accent-color-darkest: #231942;
+    --accent-color-green: #28eb76;
+
+    /* Error Colors */
+    --error-color: #f8bbd0;
+    --error-color-border: #e63946;
+}
