@@ -222,6 +222,10 @@ lets us give different properties without needing separate ids. */
 
 
 
+
+
+
+
 /*** footer ***
   
   Purpose:
@@ -413,7 +417,7 @@ lets us give different properties without needing separate ids. */
   border-color: red;
   background-color: rgb(255, 173, 173);
 
-  /* Set border-color and background */
+  
 }
 
 
@@ -422,7 +426,86 @@ lets us give different properties without needing separate ids. */
 
 
 /*** Animations [PLACEHOLDER] [ADDED IN UNIT 8] ***/
-/*** Success Modal [PLACEHOLDER] [ADDED IN UNIT 9] ***/
+
+
+/*** Success Modal  ***
+  
+  Purpose:
+  - Add style rules to your website's pop-up modal, which appears
+    when a user successfully submits the RSVP form
+
+  When To Modify:
+  - [ ] Project 9 (REQUIRED FEATURE)
+  - [ ] Any time after
+***/
+
+.modal {
+  display: none;   /* modal should be hidden by default*/
+  position: fixed; /* modal cannot move around the screen */
+  z-index: 2;      /* modal appears above other elements; 
+  /* z-index is the third axis -- depth, so z-index controls which elements are in front of or behind others, just like depth in 3D space. */
+  
+  /* TODO: Make the modal fill the entire screen */
+  left: 0;
+  top: 0; 
+  /* combining values of 0 for top and left meaning we have the image at the top left corner of the screen */
+  width: 100%;
+  height: 100%; 
+  /* Setting width and height to 100% makes the modal take up the entire page*/
+
+  /* Add a semi-transparent background to shadow non-modal elements*/
+  background-color: rgba(0,0,0,0.4); /* 40% opacity black */
+
+  /* Flexbox settings for modal */
+  /* These won't apply until we update "display:" from "hidden" to "flex" in our JS */
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-container {
+    /* Change modal size and spacing here */
+    padding: 50px;
+    width: 55%;
+    border-radius: 5%;
+
+    /* Customize modal style here */
+    background-color:var(--h1-color);
+    color: black;
+    text-align: center;
+    font-size: 1rem;
+    font-family: monospace;
+
+    /* Optional: Use flexbox to customize .modal-item layout */
+    display: flex;
+    flex-direction: row;
+    position: relative;
+
+}
+
+.modal-item {
+    /* Optional: Style individual elements within the modal */
+}
+
+#modal-img {
+  width: 200px;
+  height: auto;
+  margin-left: 30px;
+}
+
+#modal-button-div {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border-radius: 5%;
+  
+}
+
+#modal-button {
+  background-color: red;
+  color: white;
+}
+
 
 
 /* Figure out how to fix white border around page when applying dark mode; 
@@ -454,6 +537,11 @@ lets us give different properties without needing separate ids. */
   font-weight: bold;
 
 
+}
+
+#reduce-motion-button {
+  padding: 8px;
+  font-weight: bold;
 }
 
 
